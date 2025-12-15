@@ -1,7 +1,7 @@
 <!-- Header Section -->
 <h1 align="center">Hi there, I'm MOHAMED NIYAZ ! </h1>
 
-<h3 align="center"> XR/AI Developer | ML Enthusiast | Unity Specialist</h3>
+<h3 align="center"> XR/AI Developer | ML Enthusiast | Fullstack Developer</h3>
 
 <!-- Social Links / Badges -->
 <p align="center">
